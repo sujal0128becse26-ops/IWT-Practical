@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Client-Server Demo</title>
+  <link rel="stylesheet" href="style.css"> <!-- request 2: CSS file -->
+</head>
+<body>
+  <h1>Client-Server Demo</h1>
+  <p>Click the link below to request data.json from the server.</p>
+  <img src="logo.png" alt="Logo" width="120"> <!-- request 3: image -->
+  <!-- request 4: clicking the link sends an HTTP GET request for data.json
+       (no JavaScript needed) and the response is shown in the frame below -->
+  <p><a class="btn" href="data.json" target="response-frame">Request data from server</a></p>
+  <iframe name="response-frame" title="Server response (data.json)"></iframe>
+</body>
+</html>

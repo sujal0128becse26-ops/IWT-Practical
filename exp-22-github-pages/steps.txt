@@ -1,0 +1,27 @@
+Steps and Git commands
+
+# 1. Project folder (tested and optimised static website from Experiment 21)
+techfest/
+  |-- index.html
+  |-- css/styles.min.css
+  `-- img/   (WebP images)
+
+# 2. Create the repository on GitHub: New repository -> name: techfest-2026 -> Public -> Create
+
+# 3. Upload the files from Git Bash / VS Code terminal
+cd techfest
+git init
+git add .
+git commit -m "Initial commit: Tech Fest 2026 website"
+git branch -M main
+git remote add origin https://github.com/rahulkakwani/techfest-2026.git
+git push -u origin main
+
+# 4. Enable GitHub Pages
+#    Repository -> Settings -> Pages -> Build and deployment
+#    Source : Deploy from a branch  |  Branch : main /(root) -> Save
+
+# 5. After 1-2 minutes the site is live at
+#    https://rahulkakwani.github.io/techfest-2026/
+
+# 6. Verify : open the URL, test all links and check the page on mobile and desktop
